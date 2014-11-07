@@ -1,7 +1,7 @@
 ## Omega Theme
 https://www.drupal.org/project/omega
-* Using Omega 4.3.x as the base theme engine
-* 
+* Currently Using Omega 4.3.x as the base theme engine
+* Subthemes using this framework should be derived from pul_base
 
 ## Singularity
 Grid Management
