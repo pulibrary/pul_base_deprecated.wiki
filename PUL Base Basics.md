@@ -18,3 +18,9 @@ http://bourbon.io/
 ## Bitters
 Normalization Library
 http://bitters.bourbon.io/
+
+## Grunt
+JavaScript Task Runner
+http://gruntjs.com/
+
+To compile styles run `grunt tigerstyle` in the terminal
