@@ -1,1 +1,1 @@
-grunt tigerstyle
+run `grunt tigerstyle`
